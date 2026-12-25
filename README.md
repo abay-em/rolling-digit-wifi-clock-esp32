@@ -1,9 +1,10 @@
 # Live WiFi Clock
 
-A minimal yet polished ESP32-C3 desk clock that syncs time over WiFi and displays it on a 128×64 SSD1306 OLED with smooth per-digit rolling animations.
-Inspired by retro flip clocks and designed to be simple, clean, and always accurate.
+An ESP32-C3 desk clock that syncs time over WiFi and displays it on a 128x64 SSD1306 OLED with per-digit rolling animations. Inspired by retro flip clocks.
 
-![Live WiFi Clock](IMG_20260530_022332383.jpg)
+<img src="demo/clock-upright.jpg" alt="Live WiFi Clock on ESP32-C3" width="320" />
+
+[Watch the rolling digit demo video](demo/VID_20260530_022449531%20(1).mp4)
 
 ---
 
@@ -17,7 +18,7 @@ Inspired by retro flip clocks and designed to be simple, clean, and always accur
 - Blinking colon separator
 - Auto-centered date display (e.g. Sat, 30 May 2026)
 - India Standard Time (IST, UTC+5:30) out of the box
-- Zero artificial delays — jumps straight to clock after sync
+- Zero artificial delays: jumps straight to clock after sync
 
 ---
 
@@ -32,9 +33,9 @@ Inspired by retro flip clocks and designed to be simple, clean, and always accur
 
 ## Wiring
 
-![Circuit Diagram](Circuit Diagram.png)
+![Circuit Diagram](Circuit%20Diagram/Circuit%20Diagram.png)
 
-OLED (SSD1306 — I²C)
+OLED (SSD1306, I2C)
 
 | OLED | ESP32-C3 | Wire Color |
 |------|----------|------------|
@@ -60,7 +61,7 @@ OLED (SSD1306 — I²C)
   - Adafruit GFX Library
 
 ---
-## Important — Before Uploading
+## Important: Before Uploading
 
 The ESP32 can sometimes store stale WiFi credentials in flash memory from previous sketches, which causes silent connection failures even with correct credentials. To prevent this:
 
@@ -76,8 +77,8 @@ This is especially important if the clock is stuck on "Connecting to WiFi..." or
 
 ### 1. Install Libraries (Arduino IDE)
 
-- **Adafruit SSD1306** — `Adafruit_SSD1306`
-- **Adafruit GFX Library** — `Adafruit_GFX`
+- **Adafruit SSD1306** (`Adafruit_SSD1306`)
+- **Adafruit GFX Library** (`Adafruit_GFX`)
 
 Install both via **Sketch → Include Library → Manage Libraries**.
 
@@ -103,7 +104,7 @@ Upload the sketch. On boot the display shows:
 1. `Live WiFi Clock`
 2. `Connecting to WiFi...`
 3. `WiFi Connected!` (or `Connection Failed` if unreachable)
-4. Clock starts immediately — all digits roll up from zero to the synced time
+4. Clock starts immediately, rolling all digits up from zero to the synced time
 
 ---
 
