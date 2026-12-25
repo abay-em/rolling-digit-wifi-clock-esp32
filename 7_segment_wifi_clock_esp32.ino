@@ -1,5 +1,5 @@
  /* MIT License
- * Copyright (c) 2026 abaymelethil
+ * Copyright (c) 2026 Abay
 
  * Hardware:  ESP32-C3 SuperMini
  * Display:   0.96" SSD1306 OLED 128x64 (I2C)
@@ -7,7 +7,7 @@
  * Timezone:  IST (UTC+5:30) via POSIX string
  * NTP:       in.pool.ntp.org
  *
- * https://github.com/Abaymelethil/Seven_segment_wifi_clock_esp32
+ * https://github.com/abay-em/rolling-digit-wifi-clock-esp32
  *
  * IMPORTANT — Before uploading for the first time (or if WiFi won't connect):
  *   Tools → Erase All Flash Before Sketch Upload → Enabled
